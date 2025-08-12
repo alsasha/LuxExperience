@@ -1,4 +1,4 @@
-# Capitole Film Application
+# LuxExperience Film Application
 
 A modern React-based film discovery application with server-side rendering, built with TypeScript, Vite, and Express.
 
@@ -13,12 +13,12 @@ A modern React-based film discovery application with server-side rendering, buil
 1. **Clone and install dependencies**
    ```bash
    # Using GitHub CLI
-   gh repo clone alsasha/Capitole
-   cd Capitole
+   gh repo clone alsasha/LuxExperience
+   cd LuxExperience
    
    # Or using git directly
-   git clone https://github.com/alsasha/Capitole.git
-   cd Capitole
+   git clone https://github.com/alsasha/LuxExperience.git
+   cd LuxExperience
    
    npm install
    ```
